@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink-50: #050507;
+  --color-ink-100: #0a0a0c;
+  --color-ink-200: #15151a;
+  --color-ink-300: #1f1f25;
+  --color-ink-600: #5a5a66;
+  --color-ink-700: #8a8a96;
+  --color-ink-800: #b5b5bd;
+  --color-ink-900: #f5f5f7;
+
+  --color-ember-100: #FAC775;
+  --color-ember-200: #EF9F27;
+  --color-ember-900: #412402;
+
+  --color-civic-200: #85B7EB;
+  --color-civic-400: #378ADD;
+  --color-civic-600: #185FA5;
+
+  --tracking-brutal: 0.16em;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --animate-glow: ritualGlow 3s ease-in-out infinite;
+}
+
+@keyframes ritualGlow {
+  0%, 100% { box-shadow: 0 0 24px rgba(55, 138, 221, 0.18); }
+  50%      { box-shadow: 0 0 48px rgba(55, 138, 221, 0.45); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-glow { animation: none !important; }
+}
+
+body {
+  background-color: var(--color-ink-50);
+  color: var(--color-ink-900);
+  font-family: var(--font-sans);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Background pattern */
+.bg-grid {
+  position: relative;
+}
+.bg-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(var(--color-ink-300) 1px, transparent 1px);
+  background-size: 40px 40px;
+  opacity: 0.15;
+  z-index: 0;
+}
+.bg-grid > * {
+  position: relative;
+  z-index: 10;
+}

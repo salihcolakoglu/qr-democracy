@@ -1,0 +1,8 @@
+{
+  "name": "QR Democracy",
+  "description": "Every QR code is a small democracy. A physical QR mapped to a Base L2 NFT where community voting determines the URL output daily at 03:33 TRT.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
